@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SmartAttend — Smart Attendance Marking System</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f0f4f8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 24px 16px;
+        }
+        .hero {
+            text-align: center;
+            max-width: 480px;
+        }
+        .brand-icon {
+            width: 72px;
+            height: 72px;
+            background: #2563eb;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+        .hero h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 15px;
+            color: #64748b;
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            padding: 12px 28px;
+            background: #2563eb;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .btn-primary:hover { background: #1d4ed8; }
+        .btn-secondary {
+            padding: 12px 28px;
+            background: #fff;
+            color: #374151;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .btn-secondary:hover { background: #f1f5f9; }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin-top: 40px;
+            width: 100%;
+            max-width: 480px;
+        }
+        .feature-item {
+            background: #fff;
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .feature-item .fi { font-size: 24px; margin-bottom: 6px; }
+        .feature-item p { font-size: 12px; color: #374151; font-weight: 600; }
+        .footer { margin-top: 32px; font-size: 12px; color: #94a3b8; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="brand-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24">
+                <path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"
+                      stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+        </div>
+        <h1>SmartAttend</h1>
+        <p>The easiest way to mark and track attendance using QR codes. No paper, no hassle.</p>
+        <div class="btn-group">
+            <a href="Login" class="btn-primary">Sign In</a>
+            <a href="UserRegistration" class="btn-secondary">Create Account</a>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-item">
+            <div class="fi">&#128247;</div>
+            <p>QR-based Marking</p>
+        </div>
+        <div class="feature-item">
+            <div class="fi">&#128202;</div>
+            <p>Live Reports</p>
+        </div>
+        <div class="feature-item">
+            <div class="fi">&#128274;</div>
+            <p>Secure &amp; Fast</p>
+        </div>
+    </div>
+
+    <p class="footer">SmartAttend &copy; 2026 &mdash; College Attendance System</p>
+</body>
+</html>
